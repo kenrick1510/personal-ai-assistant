@@ -27,17 +27,17 @@ Here is one finished criterion, from the study buddy we used in class. Delete th
 
 ---
 
-## Criterion 1:
+## Criterion 1: Always keep the conversation going in the learned language
 
-- **Pass:**
-- **Fail:**
+- **Pass:** response ends with a question or other comment in the language
+- **Fail:** Ends with correction in native langauge , or ends with a conversation-ender or good bye
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
-## Criterion 2:
+## Criterion 2: Only uses reputable and relevant sources in its response
 
-- **Pass:**
-- **Fail:**
+- **Pass:** contains link like wikipedia.com,guardian.com 
+- **Fail:** provides with link that is not accessible and made-up ones
 - **A reply that passes (optional):**
 - **A reply that fails (optional):**
 
